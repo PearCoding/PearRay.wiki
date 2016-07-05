@@ -4,7 +4,7 @@
 
 **PearRay** is an experimental ray tracing application framework to create photorealistic or artistic single images or animation sequences. It's in active development, but misses some of the 'required' features to be fully production ready.
 
-See the [Road Map](/PearCoding/PearRay/wiki/RoadMap) for more information about the current status of the project.
+See the [Road Map](/PearCoding/PearRay/wiki/Road-Map) for more information about the current status of the project.
 
 ## Features (Upcoming)
 * High quality images based on **Spectral Rendering** and **Multiple Importance Sampling**.
@@ -15,7 +15,7 @@ See the [Road Map](/PearCoding/PearRay/wiki/RoadMap) for more information about 
 
 ## Resources
 
-* [Road Map](/PearCoding/PearRay/wiki/RoadMap)
+* [Road Map](/PearCoding/PearRay/wiki/Road-Map)
 * [Gallery](/PearCoding/PearRay/wiki/Gallery)
 * [Examples](/PearCoding/PearRay/wiki/Examples)
 * [Tutorials](/PearCoding/PearRay/wiki/Tutorials)
