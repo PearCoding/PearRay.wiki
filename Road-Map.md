@@ -4,7 +4,7 @@ Of course all milestones include bug fixing and code improvements aswell.
 The order of feature releases can change!
 
 ***
-
+* _Older release not documented._
 * _Version 0.8_
     * [**DONE**] Direct integrator
     * [**DONE**] Bidirect integrator
