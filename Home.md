@@ -1,0 +1,60 @@
+**THIS WIKI IS CURRENTLY ON MAINTENANCE!**
+
+***
+
+**PearRay** is an experimental ray tracing application framework to create photorealistic or artistic single images or animation sequences. It's in active development, but misses some of the 'required' features to be fully production ready.
+
+See the [Road Map](/PearCoding/PearRay/wiki/RoadMap) for more information about the current status of the project.
+
+## Features (Upcoming)
+* High quality images based on **Spectral Rendering** and **Multiple Importance Sampling**.
+* Three available integrators. (**Distributed Raytracing**, **Bidirectional Raytracing** and **VCM**( _Not implemented_ ))
+* Shaders based on [**OSL**](https://github.com/imageworks/OpenShadingLanguage) with **Displacement Mapping**. (_TODO_)
+* Resource Caching
+* **multi core** and **GPU** based rendering.
+
+## Resources
+
+* [Road Map](/PearCoding/PearRay/wiki/RoadMap)
+* [Gallery](/PearCoding/PearRay/wiki/Gallery)
+* [Examples](/PearCoding/PearRay/wiki/Examples)
+* [Tutorials](/PearCoding/PearRay/wiki/Tutorials)
+
+## Installing
+The PearRay build system uses [CMake](https://cmake.org/) (>= 2.6) and is buildable on
+Windows and Linux systems. MacOS is not tested.
+
+#### Requirements
+You need the following libraries to compile PearRay from source:
+* [Boost](http://www.boost.org/) (>= 1.36)
+* [FreeImage](http://freeimage.sourceforge.net)
+* [OpenCL](https://www.khronos.org/opencl/) (>= 1.1; Optional, but highly recommended!)
+* [Qt](https://www.qt.io/) (>= 5.0; Only needed if GUI interface is desired)
+
+#### Compile
+Just run cmake and make to compile the source on Linux: (on the root directory)
+
+    mkdir ./build
+    cd ./build
+    cmake ../
+    make
+
+For Windows builds we recommend using CMake GUI and the VisualStudio option.
+
+##### Available CMake options
+_Make sure to activate Advanced Options when using CMake GUI_
+
+| Option        | Description   | Default |
+| ------------- |:-------------:| -----:|
+| PR_ONLY_LIBRARY | Will only compile the main and util library. | Off |
+| PR_NO_GPU | Disables GPU support provided by OpenCL.<br>Will be set automaticly to On when OpenCL is not found. | Off |
+| PR_BUILD_VIEWER | Builds the Qt based PearRay viewer.<br>Will be set automaticly to Off when Qt is not found.<br>**CLI still missing!** | On |
+#### Run
+Just run the PearRay Viewer or the CLI version(missing).
+
+    rayview
+    raycli
+
+For more information about the both interfaces and their command line arguments see their respective pages:
+* [RayView](/PearCoding/PearRay/wiki/RayView)
+* [RayCLI](/PearCoding/PearRay/wiki/RayCLI)
