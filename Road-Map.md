@@ -1,6 +1,8 @@
 This page contains the currently planned features for each version milestone.
 Of course all milestones include bug fixing and code improvements aswell.
 
+The order of feature releases can change!
+
 ***
 
 * _Version 0.8_
@@ -22,12 +24,14 @@ Of course all milestones include bug fixing and code improvements aswell.
 * Version 0.11
     * Resource Caching
     * GPU based intersection tests
+    * Command Line Interface ([PearCLI](/PearCoding/PearRay/wiki/PearCLI))
 
 * Version 1.0
     * Animation
     * Motion Blur
 
 * Version 1.1
+    * VCM
     * OpenSubDiv
     * B-Splines / NURBS
 
