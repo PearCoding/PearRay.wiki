@@ -32,23 +32,31 @@ You need the following libraries to compile PearRay from source:
 * [Qt](https://www.qt.io/) (>= 5.0; Only needed if GUI interface is desired)
 
 #### Compile
-Just run cmake and make to compile the source on Linux: (on the root directory)
+* **Linux**
 
-    mkdir ./build
-    cd ./build
-    cmake ../
-    make
+    Just run `cmake` and `make` to compile the source (on the root directory)
 
-For Windows builds we recommend using CMake GUI and the VisualStudio option.
+        mkdir ./build
+        cd ./build
+        cmake ../
+        make
+
+* **Windows**
+
+    For Windows builds we recommend using CMake GUI and the VisualStudio option.
 
 ##### Available CMake options
 _Make sure to activate Advanced Options when using CMake GUI_
 
 | Option        | Description   | Default |
 | ------------- |:-------------:| -----:|
-| PR_ONLY_LIBRARY | Will only compile the main and util library. | Off |
-| PR_NO_GPU | Disables GPU support provided by OpenCL.<br>Will be set automaticly to On when OpenCL is not found. | Off |
-| PR_BUILD_VIEWER | Builds the Qt based PearRay viewer.<br>Will be set automaticly to Off when Qt is not found.<br>**CLI still missing!** | On |
+| PR_ONLY_LIBRARY | Will only compile the main and util library. | OFF |
+| PR_NO_GPU | Disables GPU support provided by OpenCL.<br>Will be set automaticly to On when OpenCL is not found. | OFF |
+| PR_BUILD_VIEWER | Builds the Qt based PearRay viewer.<br>Will be set automaticly to Off when Qt is not found.<br>**CLI still missing!** | ON |
+| PM_USE_SIMD | Use SIMD (min. SSE1 & SSE2) implementation of PearMath, if supported. | ON |
+| PM_FORCE_SSE3 | Force SSE3 support even when detection fails. | OFF |
+| PM_FORCE_SSSE3 | Force SSSE3 support even when detection fails. | OFF |
+| PM_FORCE_SSE4 | Force SSE4 support even when detection fails. | OFF |
 #### Run
 Just run the PearRay Viewer or the CLI version(missing).
 
