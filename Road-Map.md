@@ -18,6 +18,7 @@ The order of feature releases can change!
     * [**DONE**] Fast SAH-KD tree implementation
 
 * **Version 0.10 (Next)**
+    * More materials
     * OSL Shader
     * Displacement Mapping
 
