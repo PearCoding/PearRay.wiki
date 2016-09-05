@@ -19,6 +19,7 @@ The order of feature releases can change!
 
 * **Version 0.10 (Next)**
     * [**DONE**] Command Line Interface ([PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI))
+    * [**DONE**] Halton Quasi-Monte-Carlo Sampling
     * [**DONE**] Progressive Photon Mapping
     * More materials
     * OSL Shader
