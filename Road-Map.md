@@ -21,11 +21,13 @@ The order of feature releases can change!
     * [**DONE**] Command Line Interface ([PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI))
     * [**DONE**] Halton Quasi-Monte-Carlo Sampling
     * [**DONE**] Progressive Photon Mapping
+
+* Version 0.11
     * More materials
     * OSL Shader
     * Displacement Mapping
 
-* Version 0.11
+* Version 0.12
     * Resource Caching
     * GPU based intersection tests
 
