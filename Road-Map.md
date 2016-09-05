@@ -18,6 +18,8 @@ The order of feature releases can change!
     * [**DONE**] Fast SAH-KD tree implementation
 
 * **Version 0.10 (Next)**
+    * [**DONE**] Command Line Interface ([PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI))
+    * [**DONE**] Progressive Photon Mapping
     * More materials
     * OSL Shader
     * Displacement Mapping
@@ -25,7 +27,6 @@ The order of feature releases can change!
 * Version 0.11
     * Resource Caching
     * GPU based intersection tests
-    * Command Line Interface ([PearCLI](/PearCoding/PearRay/wiki/PearCLI))
 
 * Version 1.0
     * Animation
