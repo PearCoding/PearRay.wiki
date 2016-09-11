@@ -11,7 +11,7 @@ The PearRay Command Line Interface (`pearray` binary) is a gui-less interface to
 | -p | --progress | SECONDS | Progress information will be produced in a specific interval. Default is every one second. | `pearray -p scene.prc` |
 | -i | --input | FILE | The used [scene description file](https://github.com/PearCoding/PearRay/wiki/PRC). Is also always the first positional argument. | `pearray scene.prc` |
 | -o | --output | PATH | A directory where the output is produced. If not specified, `./scene` will be used. Is the second positional argument. | `pearray scene.prc ./test` |
-| -C | --config | FILE | A additional [configuration file](https://github.com/PearCoding/PearRay/wiki/Configuration_File). | `pearray scene.prc ./test -C config.ini` |
+| -C | --config | FILE | A additional [configuration file](https://github.com/PearCoding/PearRay/wiki/Configuration-File). | `pearray scene.prc ./test -C config.ini` |
 | | --display | `image`, `net` | The used display driver. Default is `image` and `net` is still experimental. | `pearray scene.prc ./test -C config.ini --display=image` |
 
 #### Image options
@@ -28,4 +28,4 @@ The PearRay Command Line Interface (`pearray` binary) is a gui-less interface to
 
 #### Other options
 Every option group ending with an `[*]` can be set by the configuration file. The command line arguments override the arguments specified in the configuration file.
-See the [configuration file](https://github.com/PearCoding/PearRay/wiki/Configuration_File) page to get more information.
+See the [configuration file](https://github.com/PearCoding/PearRay/wiki/Configuration-File) page to get more information.
