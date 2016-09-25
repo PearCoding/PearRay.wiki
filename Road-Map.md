@@ -21,6 +21,8 @@ The order of feature releases can change!
     * [**DONE**] Command Line Interface ([PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI))
     * [**DONE**] Halton Quasi-Monte-Carlo Sampling
     * [**DONE**] Progressive Photon Mapping
+    * BVH
+    * Entity System - Rework
 
 * Version 0.11
     * More materials
