@@ -22,7 +22,9 @@ The order of feature releases can change!
     * [**DONE**] Halton Quasi-Monte-Carlo Sampling
     * [**DONE**] Progressive Photon Mapping
     * BVH
-    * Entity System - Rework
+    * [**DONE**] Entity System - Rework
+    * [**DONE**] Simple AOVs
+    * [**DONE**] Spectral Working Tools
 
 * Version 0.11
     * More materials
