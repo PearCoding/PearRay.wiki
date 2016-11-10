@@ -11,22 +11,24 @@ The order of feature releases can change!
     * [**DONE**] Wavefront importer
     * [**DONE**] GPU support
 
-* **Version 0.9 (Current)**
+* Version 0.9 
     * [**DONE**] Depth of Field
     * [**DONE**] Multiple Importance Sampling
     * [**DONE**] Multi Jittered Sampling
     * [**DONE**] Fast SAH-KD tree implementation
 
-* **Version 0.10 (Next)**
+* **Version 0.10 (Current)**
     * [**DONE**] Command Line Interface ([PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI))
     * [**DONE**] Halton Quasi-Monte-Carlo Sampling
     * [**DONE**] Progressive Photon Mapping
-    * BVH
+    * ~~BVH~~
     * [**DONE**] Entity System - Rework
     * [**DONE**] Simple AOVs
     * [**DONE**] Spectral Working Tools
 
-* Version 0.11
+* **Version 0.11 (Next)**
+    * Ray Pipeline Rework
+    * BVH
     * More materials
     * OSL Shader
     * Displacement Mapping
