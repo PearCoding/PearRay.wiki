@@ -2,7 +2,7 @@
 
 ***
 
-**PearRay** is an experimental ray tracing application framework to create photorealistic or artistic single images or animation sequences. It's in active development, but still misses some of the 'required' features to be fully production ready.
+**PearRay** is an experimental high accurate ray tracing application framework to create physical plausible, photo realistic or artistic single images or animation sequences. It's in active development, but still misses some of the 'required' features to be fully production ready.
 
 See the [Road Map](/PearCoding/PearRay/wiki/Road-Map) for more information about the current status of the project.
 
@@ -11,6 +11,7 @@ See the [Road Map](/PearCoding/PearRay/wiki/Road-Map) for more information about
 * Different integrators. (**Distributed Raytracing**, **Bidirectional Raytracing**, **Progressive Photon Mapping** and **VCM**( _Not implemented_ ))
 * Shaders based on [**OSL**](https://github.com/imageworks/OpenShadingLanguage) with **Displacement Mapping**. (_TODO_)
 * Resource Caching
+* Radiometric, photometric or color based simulation.
 * **multi core** and **GPU**-supported rendering.
 
 ## Resources
@@ -56,8 +57,12 @@ _Make sure to activate Advanced Options when using CMake GUI_
 | ------------- |:-------------:| -----:|
 | PR_ONLY_LIBRARY | Will only compile the main and utility library. | OFF |
 | PR_NO_GPU | Disables GPU support provided by OpenCL.<br>Will be set automatically to On when OpenCL is not found. | OFF |
-| PR_NO_NETWORK | Disables Network support provided by Boost. | OFF |
+| PR_NO_NETWORK | Disables experimental Network support provided by Boost. | OFF |
+| PR_USE_TRIANGLE_WATERTIGHT | Use Watertight triangle intersection algorithm instead of Trombore. | OFF |
 | PR_BUILD_VIEWER | Builds the Qt based PearRay viewer.<br>Will be set automatically to Off when Qt is not found. | ON |
+| PR_BUILD_TESTS | Build additional tests. | ON |
+| PR_BUILD_PROFILE | Build additional profiling information to be used by internal profiler. Only for development! | OFF |
+| PR_WITH_ASSERTS | Build with asserts. Disable for production code. | ON |
 | PM_USE_SIMD | Use SIMD (min. SSE1 & SSE2) implementation of PearMath, if supported. | ON |
 | PM_FORCE_SSE3 | Force SSE3 support even when detection fails. | OFF |
 | PM_FORCE_SSSE3 | Force SSSE3 support even when detection fails. | OFF |
