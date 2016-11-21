@@ -23,7 +23,7 @@ See the [Road Map](/PearCoding/PearRay/wiki/Road-Map) for more information about
 * [Trello Board](https://trello.com/b/qKIKNU3K)
 
 ## Installing
-The PearRay build system uses [CMake](https://cmake.org/) (>= 2.6) and is buildable on
+The PearRay build system uses [CMake](https://cmake.org/) (>= 2.8.7) and is buildable on
 Windows and Linux systems. MacOS is not tested.
 
 #### Requirements
