@@ -10,7 +10,7 @@ An optional raw spectral file format is also produced. The raw spectral file (.s
         * **\*.spec** Raw spectral files
 
 ### Raw spectral file Specification:
-The very simple raw spectral file is only a [zLib](http://www.zlib.net/) compressed file with the little endian binary specification:
+The very simple raw spectral file is only a [zLib](http://www.zlib.net/) compressed file with the decompressed little endian binary specification:
 
 | Offset (Byte) | Size (Byte) | Name | Description |
 |---|---|---|---|
