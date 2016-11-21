@@ -10,15 +10,14 @@ The PearRay Command Line Interface (`pearray` binary) is a gui-less interface to
 | -v | --verbose | | Pearray shows additional information. | `pearray -v scene.prc` |
 | -p | --progress | SECONDS | Progress information will be produced in a specific interval. Default is every single second. | `pearray -p scene.prc` |
 | -i | --input | FILE | The used [scene description file](https://github.com/PearCoding/PearRay/wiki/PRC). Is also always the first positional argument. | `pearray scene.prc` |
-| -o | --output | PATH | A directory where the output is produced. If not specified, `./scene` will be used. Is the second positional argument. | `pearray scene.prc ./test` |
+| -o | --output | PATH | A directory where the output is produced. If not specified, `./scene` will be used. Is the second positional argument. See [Output](https://github.com/PearCoding/PearRay/wiki/Output) for directory structure and content. | `pearray scene.prc ./test` |
 | -C | --config | FILE | A additional [configuration file](https://github.com/PearCoding/PearRay/wiki/Configuration-File). | `pearray scene.prc ./test -C config.ini` |
-| | --display | `image`, `net` | The used display driver. Default is `image` and `net` is still experimental. | `pearray scene.prc ./test -C config.ini --display=image` |
+| | --display | `image`, `net` | The used display driver. Default is `image`. `net` is still experimental. | `pearray scene.prc ./test -C config.ini --display=image` |
 
 #### Image options
 | Short | Long | Input | Description | Example |
 |-------|------|-------|-------------|---------|
 | | --img-update | SECONDS | Update interval of the image while progressing. | `pearray scene.prc --img-update=1.5` |
-| | --img-ext | STRING | Image extension. | `pearray scene.prc --img-ext=jpeg` |
 
 #### Network options
 | Short | Long | Input | Description | Example |
