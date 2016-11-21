@@ -14,8 +14,8 @@ The very simple raw spectral file is only a [zLib](http://www.zlib.net/) compres
 
 | Offset (Byte) | Size (Byte) | Name | Description |
 |---|---|---|---|
-| 0 | 4 | Magic Field | 'PR42' |
-| 4 | 4 | Sampling Count | (should be 81, but can change in the future) |
-| 8 | 4 | Width | X Resolution of render |
-| 12 | 4 | Height | Y Resolution of render |
-| 16 | Sampling Count * Width * Height * 4 | Content | raw float elements |
+| 0 | 4 (char) | Magic Field | 'PR42' |
+| 4 | 4 (uint32) | Sampling Count | (should be 81, but can change in the future) |
+| 8 | 4 (uint32) | Width | X Resolution of render |
+| 12 | 4 (uint32) | Height | Y Resolution of render |
+| 16 | Sampling Count * Width * Height * 4 (float) | Content | raw float elements |
