@@ -8,7 +8,7 @@ The PearRay Command Line Interface (`pearray` binary) is a gui-less interface to
 | -h | --help | | Pearray shows the help message and exits. | `pearray -h` |
 | -q | --quiet | | Pearray does not print messages into the console. | `pearray -q scene.prc` |
 | -v | --verbose | | Pearray shows additional information. | `pearray -v scene.prc` |
-| -p | --progress | SECONDS | Progress information will be produced in a specific interval. Default is every one second. | `pearray -p scene.prc` |
+| -p | --progress | SECONDS | Progress information will be produced in a specific interval. Default is every single second. | `pearray -p scene.prc` |
 | -i | --input | FILE | The used [scene description file](https://github.com/PearCoding/PearRay/wiki/PRC). Is also always the first positional argument. | `pearray scene.prc` |
 | -o | --output | PATH | A directory where the output is produced. If not specified, `./scene` will be used. Is the second positional argument. | `pearray scene.prc ./test` |
 | -C | --config | FILE | A additional [configuration file](https://github.com/PearCoding/PearRay/wiki/Configuration-File). | `pearray scene.prc ./test -C config.ini` |
