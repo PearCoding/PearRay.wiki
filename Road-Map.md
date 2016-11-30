@@ -27,6 +27,7 @@ The order of feature releases can change!
     * [**DONE**] Spectral Working Tools
 
 * **Version 0.11 (Next)**
+    * [**DONE**] Image Tiling (for huge resolutions useful)
     * Ray Pipeline Rework
     * BVH
     * More materials
