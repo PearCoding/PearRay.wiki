@@ -6,8 +6,8 @@ The configuration file is a plain ini file containing arguments, which also can 
 | INI | CLI | Input | Description | Default |
 |-------|------|-------|-------------|---------|
 | count | --threads | INT | Amount of threads used for processing. Set 0 for automatic detection. | 0 |
-| tile_x | --tile_x | INT | Amount of horizontal tiles used in threading. | 8 |
-| tile_y | --tile_y | INT | Amount of vertical tiles used in threading. | 8 |
+| tile_x | --rtx | INT | Amount of horizontal tiles used in threading. | 8 |
+| tile_y | --rty | INT | Amount of vertical tiles used in threading. | 8 |
 
 #### Scene options `[Scene]`
 | INI | CLI | Input | Description | Default |
@@ -17,6 +17,8 @@ The configuration file is a plain ini file containing arguments, which also can 
 | width | --width | INT | Override the x resolution of the scene with this one. | |
 | height | --height | INT | Override the y resolution of the scene with this one. | |
 | crop | --crop | INT INT INT INT | Override the crop settings with this one. | |
+| tile_x | --itx | INT | Amount of horizontal tiles used in image tiling. | 8 |
+| tile_y | --ity | INT | Amount of vertical tiles used in image tiling. | 8 |
 
 #### Renderer options `[Renderer]`
 | INI | CLI | Input | Description | Default |
