@@ -56,17 +56,13 @@ _Make sure to activate Advanced Options when using CMake GUI_
 | Option        | Description   | Default |
 | ------------- |:-------------:| -----:|
 | PR_ONLY_LIBRARY | Will only compile the main and utility library. | OFF |
-| PR_WITH_GPU | Enables GPU support provided by OpenCL.<br>Will be set automatically to Off when OpenCL is not found. | ON |
+| PR_WITH_GPU_SUPPORT | Enables GPU support provided by OpenCL.<br>Will be set automatically to Off when OpenCL is not found. | ON |
 | PR_WITH_NETWORK | Enables experimental Network support provided by Boost. (CURRENTLY DISABLED) | ON |
 | PR_WITH_ASSERTS | Build with asserts. Disable for production code. | ON |
 | PR_USE_TRIANGLE_WATERTIGHT | Use Watertight triangle intersection algorithm instead of Trombore. | OFF |
 | PR_BUILD_VIEWER | Builds the Qt based PearRay viewer.<br>Will be set automatically to Off when Qt is not found. | ON |
 | PR_BUILD_TESTS | Build additional tests. | ON |
 | PR_BUILD_PROFILE | Build additional profiling information to be used by internal profiler. Only for development! | OFF |
-| PM_USE_SIMD | Use SIMD (min. SSE1 & SSE2) implementation of PearMath, if supported. | ON |
-| PM_FORCE_SSE3 | Force SSE3 support even when detection fails. | OFF |
-| PM_FORCE_SSSE3 | Force SSSE3 support even when detection fails. | OFF |
-| PM_FORCE_SSE4 | Force SSE4 support even when detection fails. | OFF |
 #### Run
 Just run the PearRay Viewer or the CLI version.
 
