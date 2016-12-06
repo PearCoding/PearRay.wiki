@@ -11,7 +11,7 @@ See the [Road Map](/PearCoding/PearRay/wiki/Road-Map) for more information about
 * Different integrators. (**Distributed Raytracing**, **Bidirectional Raytracing**, **Progressive Photon Mapping** and **VCM**( _Not implemented_ ))
 * Shaders based on [**OSL**](https://github.com/imageworks/OpenShadingLanguage) with **Displacement Mapping**. (_TODO_)
 * Resource Caching
-* Radiometric, photometric or color based simulation.
+* Radiometric (limited to visible spectrum), photometric or color based simulation.
 * **multi core** and **GPU**-supported rendering.
 
 ## Resources
