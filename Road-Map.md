@@ -33,6 +33,7 @@ The order of feature releases can change!
     * Displacement Mapping
 
 * Version 0.12
+    * Python API
     * BVH
     * Resource Caching
     * GPU based intersection tests
