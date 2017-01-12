@@ -21,20 +21,19 @@ The order of feature releases can change!
     * [**DONE**] Command Line Interface ([PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI))
     * [**DONE**] Halton Quasi-Monte-Carlo Sampling
     * [**DONE**] Progressive Photon Mapping
-    * ~~BVH~~
     * [**DONE**] Entity System - Rework
     * [**DONE**] Simple AOVs
     * [**DONE**] Spectral Working Tools
 
 * **Version 0.11 (Next)**
     * [**DONE**] Image Tiling (for huge resolutions useful)
-    * Ray Pipeline Rework
-    * BVH
-    * More materials
+    * ~~Ray Pipeline Rework~~
+    * Better Attribute System
     * OSL Shader
     * Displacement Mapping
 
 * Version 0.12
+    * BVH
     * Resource Caching
     * GPU based intersection tests
 
