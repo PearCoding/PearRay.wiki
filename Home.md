@@ -29,12 +29,16 @@ Windows and Linux systems. MacOS is not tested.
 #### Requirements
 You need at least the following libraries to compile PearRay from source:
 * [Boost](http://www.boost.org/) (>= 1.36)
+* [Eigen3](http://eigen.tuxfamily.org)
+* [tinyobjloader](https://github.com/syoyo/tinyobjloader) (included into source)
 * [OpenImageIO](https://sites.google.com/site/openimageio/home)
+* [Intel Threading Building Blocks](https://www.threadingbuildingblocks.org/)
 
 Following libraries are optional:
 * [OpenCL](https://www.khronos.org/opencl/) (>= 1.1; Optional, but highly recommended!)
 * [Qt](https://www.qt.io/) (>= 5.0; Only needed if GUI interface is desired)
 * [OSL](https://github.com/imageworks/OpenShadingLanguage) (for shader support)
+* [minieigen](https://github.com/eudoxos/minieigen) (for Python support)
 
 #### Compile
 * **Linux**
