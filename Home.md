@@ -38,7 +38,6 @@ Following libraries are optional:
 * [OpenCL](https://www.khronos.org/opencl/) (>= 1.1; Optional, but highly recommended!)
 * [Qt](https://www.qt.io/) (>= 5.0; Only needed if GUI interface is desired)
 * [OSL](https://github.com/imageworks/OpenShadingLanguage) (for shader support)
-* [minieigen](https://github.com/eudoxos/minieigen) (for Python support)
 
 #### Compile
 * **Linux**
