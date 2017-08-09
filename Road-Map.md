@@ -27,15 +27,15 @@ The order of feature releases can change!
 
 * **Version 0.11 (Next)**
     * [**DONE**] Image Tiling (for huge resolutions useful)
-    * Ray Pipeline Rework
+    * ~~~Ray Pipeline Rework~~~
     * [**DONE**] Stochastic Progressive Photon Mapping (parallel)
     * OSL Shader
-    * Displacement Mapping
+    * [**DONE**] Python API
 
 * Version 0.12
-    * Python API
     * Better Attribute System
     * BVH
+    * Displacement Mapping
     * Resource Caching
     * GPU based intersection tests
 
