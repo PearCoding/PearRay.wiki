@@ -31,15 +31,20 @@ The order of feature releases can change!
     * [**DONE**] Stochastic Progressive Photon Mapping (parallel)
     * OSL Shader
     * [**DONE**] Python API
+    * Sobel Sequence Sampling
     * Pause/Resume Feature
     * Physical Validation
 
 * Version 0.12
+    * RayView Rework
     * Better Attribute System
     * BVH
     * Displacement Mapping
     * Resource Caching
     * GPU based intersection tests
+
+* Version 0.13
+    * Volume
 
 * Version 1.0
     * Animation
