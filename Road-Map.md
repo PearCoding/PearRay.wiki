@@ -31,6 +31,8 @@ The order of feature releases can change!
     * [**DONE**] Stochastic Progressive Photon Mapping (parallel)
     * OSL Shader
     * [**DONE**] Python API
+    * Pause/Resume Feature
+    * Physical Validation
 
 * Version 0.12
     * Better Attribute System
