@@ -29,13 +29,15 @@ The order of feature releases can change!
     * [**DONE**] Image Tiling (for huge resolutions useful)
     * ~~~Ray Pipeline Rework~~~
     * [**DONE**] Stochastic Progressive Photon Mapping (parallel)
-    * OSL Shader
     * [**DONE**] Python API
+
+* Version 0.12
+    * OSL Shader
     * Sobel Sequence Sampling
     * Pause/Resume Feature
     * Physical Validation
 
-* Version 0.12
+* Version 0.13
     * RayView Rework
     * Better Attribute System
     * BVH
@@ -43,7 +45,7 @@ The order of feature releases can change!
     * Resource Caching
     * GPU based intersection tests
 
-* Version 0.13
+* Version 0.14
     * Volume
     * Scientific Analysis Tools
 
