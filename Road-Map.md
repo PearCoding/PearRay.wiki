@@ -45,6 +45,7 @@ The order of feature releases can change!
 
 * Version 0.13
     * Volume
+    * Scientific Analysis Tools
 
 * Version 1.0
     * Animation
