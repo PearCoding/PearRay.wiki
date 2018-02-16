@@ -12,7 +12,7 @@ See the [Road Map](/PearCoding/PearRay/wiki/Road-Map) for more information about
 * Shaders based on [**OSL**](https://github.com/imageworks/OpenShadingLanguage) with **Displacement Mapping**. (_TODO_)
 * Resource Caching
 * Radiometric (limited to visible spectrum), photometric or color based simulation.
-* **multi core** and **GPU**-supported rendering.
+* **multi core** rendering.
 
 ## Resources
 
@@ -35,7 +35,6 @@ You need at least the following libraries to compile PearRay from source:
 * [Intel Threading Building Blocks](https://www.threadingbuildingblocks.org/)
 
 Following libraries are optional:
-* [OpenCL](https://www.khronos.org/opencl/) (>= 1.1; Optional, but highly recommended!)
 * [Qt](https://www.qt.io/) (>= 5.0; Only needed if GUI interface is desired)
 * [OSL](https://github.com/imageworks/OpenShadingLanguage) (for shader support)
 
