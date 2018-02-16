@@ -37,6 +37,7 @@ You need at least the following libraries to compile PearRay from source:
 Following libraries are optional:
 * [Qt](https://www.qt.io/) (>= 5.0; Only needed if GUI interface is desired)
 * [OSL](https://github.com/imageworks/OpenShadingLanguage) (for shader support)
+* [pybind11](https://github.com/pybind/pybind11) (for python API)
 
 #### Compile
 * **Linux**
@@ -58,8 +59,6 @@ _Make sure to activate Advanced Options when using CMake GUI_
 | Option        | Description   | Default |
 | ------------- |:-------------:| -----:|
 | PR_ONLY_LIBRARY | Will only compile the main and utility library. | OFF |
-| PR_WITH_GPU_SUPPORT | Enables GPU support provided by OpenCL.<br>Will be set automatically to Off when OpenCL is not found. | ON |
-| PR_WITH_NETWORK | Enables experimental Network support provided by Boost. (CURRENTLY DISABLED) | ON |
 | PR_WITH_ASSERTS | Build with asserts. Disable for production code. | ON |
 | PR_USE_TRIANGLE_WATERTIGHT | Use Watertight triangle intersection algorithm instead of Trombore. | OFF |
 | PR_BUILD_VIEWER | Builds the Qt based PearRay viewer.<br>Will be set automatically to Off when Qt is not found. | ON |
