@@ -17,7 +17,7 @@ The order of feature releases can change!
     * [**DONE**] Multi Jittered Sampling
     * [**DONE**] Fast SAH-KD tree implementation
 
-* **Version 0.10 (Current)**
+* Version 0.10
     * [**DONE**] Command Line Interface ([PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI))
     * [**DONE**] Halton Quasi-Monte-Carlo Sampling
     * [**DONE**] Progressive Photon Mapping
@@ -25,29 +25,38 @@ The order of feature releases can change!
     * [**DONE**] Simple AOVs
     * [**DONE**] Spectral Working Tools
 
-* **Version 0.11 (Next)**
+* Version 0.11
     * [**DONE**] Image Tiling (for huge resolutions useful)
-    * ~~~Ray Pipeline Rework~~~
+    * [**DONE**] Ray Pipeline Rework
     * [**DONE**] Stochastic Progressive Photon Mapping (parallel)
     * [**DONE**] Python API
 
-* Version 0.12
+* **Version 0.12 (Current)**
+    * [**DONE**] RayView Rework
+    * [**DONE**] Sobel Sequence Sampling
+    * [**DONE**] Plugin System
+    * [**DONE**] Better Attribute System
+    * [**DONE**] Profiler
+
+* **Version 0.13 (Next)**
+    * [**DONE**] OpenSubdiv
+    * Curves
+    * Displacement Mapping
+
+* Version 0.14
     * OSL Shader
-    * Sobel Sequence Sampling
+    * BVH
+    * Readd Bi-Direct Integrator
+
+* Version 0.15
     * Pause/Resume Feature
     * Physical Validation
 
-* Version 0.13
-    * RayView Rework
-    * Better Attribute System
-    * BVH
-    * Displacement Mapping
-    * Resource Caching
-    * GPU based intersection tests
-
-* Version 0.14
+* Version 0.16
     * Volume
     * Scientific Analysis Tools
+    * Resource Caching
+    * GPU based intersection tests
 
 * Version 1.0
     * Animation
@@ -55,7 +64,6 @@ The order of feature releases can change!
 
 * Version 1.1
     * VCM
-    * OpenSubDiv
     * B-Splines / NURBS
 
 * Version 1.2
