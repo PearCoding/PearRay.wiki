@@ -40,13 +40,13 @@ The order of feature releases can change!
 
 * **Version 0.13 (Next)**
     * [**DONE**] OpenSubdiv
-    * Curves
+    * [**DONE**] Curves
     * Displacement Mapping
 
 * Version 0.14
     * OSL Shader
     * BVH
-    * Readd Bi-Direct Integrator
+    * Reintroduce Bi-Direct Integrator
 
 * Version 0.15
     * Pause/Resume Feature
@@ -55,7 +55,7 @@ The order of feature releases can change!
 * Version 0.16
     * Volume
     * Scientific Analysis Tools
-    * Resource Caching
+    * [**DONE**] Resource Caching
     * GPU based intersection tests
 
 * Version 1.0
