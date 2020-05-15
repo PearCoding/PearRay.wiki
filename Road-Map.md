@@ -31,31 +31,46 @@ The order of feature releases can change!
     * [**DONE**] Stochastic Progressive Photon Mapping (parallel)
     * [**DONE**] Python API
 
-* **Version 0.12 (Current)**
+* Version 0.12
     * [**DONE**] RayView Rework
     * [**DONE**] Sobel Sequence Sampling
     * [**DONE**] Plugin System
     * [**DONE**] Better Attribute System
     * [**DONE**] Profiler
 
-* **Version 0.13 (Next)**
+* **Version 0.13 (Current)**
     * [**DONE**] OpenSubdiv
     * [**DONE**] Curves
-    * Displacement Mapping
 
-* Version 0.14
-    * OSL Shader
-    * BVH
-    * Reintroduce Bi-Direct Integrator
+* **Version 0.14 (Next)**
+    * Spectral Rendering (Hero)
+    * Output Devices
 
 * Version 0.15
+    * Archives / Lazy Loading
+    * Path Guiding
+
+* Version 0.16
+    * Reintroduce Bi-Direct Integrator
+    * Displacement Mapping
+
+* Version 0.17
+    * AnyDSL Shading System
+
+* Version 0.18
+    * OSL Shader (+ AnyDSL converter)
+    * BVH
+
+* Version 0.19
     * Pause/Resume Feature
     * Physical Validation
 
-* Version 0.16
+* Version 0.20
     * Volume
     * Scientific Analysis Tools
     * [**DONE**] Resource Caching
+
+* Version 0.21
     * GPU based intersection tests
 
 * Version 1.0
@@ -67,4 +82,5 @@ The order of feature releases can change!
     * B-Splines / NURBS
 
 * Version 1.2
+    * udimm support
     * pTex support
