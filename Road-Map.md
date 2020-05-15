@@ -71,7 +71,7 @@ The order of feature releases can change!
     * [**DONE**] Resource Caching
 
 * Version 0.21
-    * GPU based intersection tests
+    * AnyDSL based intersection tests
 
 * Version 1.0
     * Animation
