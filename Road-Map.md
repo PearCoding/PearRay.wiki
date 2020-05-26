@@ -45,6 +45,7 @@ The order of feature releases can change!
 * **Version 0.14 (Next)**
     * [**DONE**] Spectral Rendering (Hero)
     * Output Devices
+    * New Shading Evaluation System
 
 * Version 0.15
     * Archives / Lazy Loading
