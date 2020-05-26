@@ -43,7 +43,7 @@ The order of feature releases can change!
     * [**DONE**] Curves
 
 * **Version 0.14 (Next)**
-    * Spectral Rendering (Hero)
+    * [**DONE**] Spectral Rendering (Hero)
     * Output Devices
 
 * Version 0.15
