@@ -1,5 +1,5 @@
 This page contains the currently planned features for each version milestone.
-Of course all milestones include bug fixing and code improvements aswell.
+Of course, all milestones include bug fixing and code improvements as well.
 
 The order of feature releases can change!
 
@@ -45,14 +45,14 @@ The order of feature releases can change!
 * **Version 0.14 (Next)**
     * [**DONE**] Spectral Rendering (Hero)
     * Output Devices
-    * New Shading Evaluation System
+    * [**DONE**] New Shading Evaluation System
 
 * Version 0.15
     * Archives / Lazy Loading
     * Path Guiding
 
 * Version 0.16
-    * Reintroduce Bi-Direct Integrator
+    * [**DONE**] Reintroduce Bi-Direct Integrator
     * Displacement Mapping
 
 * Version 0.17
@@ -60,7 +60,6 @@ The order of feature releases can change!
 
 * Version 0.18
     * OSL Shader (+ AnyDSL converter)
-    * BVH
 
 * Version 0.19
     * Pause/Resume Feature
@@ -79,7 +78,7 @@ The order of feature releases can change!
     * Motion Blur
 
 * Version 1.1
-    * VCM
+    * [**DONE**] VCM
     * B-Splines / NURBS
 
 * Version 1.2
