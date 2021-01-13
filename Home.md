@@ -9,15 +9,15 @@ See the [Road Map](/PearCoding/PearRay/wiki/Road-Map) for more information about
 ## Features (Upcoming)
 
 * High quality images based on **Spectral Rendering** and **Multiple Importance Sampling**.
-* Different integrators. (**Distributed Raytracing**, ~~Bidirectional Raytracing~~, ~~Progressive Photon Mapping~~ and **VCM**( _Not implemented_ ))
+* Different integrators. (**Distributed Raytracing**, **Bidirectional Raytracing**, **Progressive Photon Mapping** and **VCM**)
 * Shaders based on [**OSL**](https://github.com/imageworks/OpenShadingLanguage) with **Displacement Mapping**. (_TODO_)
 * Resource Caching
-* Radiometric (limited to visible spectrum), photometric or color based simulation.
+* Radiometric (limited to visible and ultra violet spectrum), photometric or color based simulation.
 * **multi core** rendering.
 
 ## Blender Addon
 
-There is an open source (still experimental) blender integration addon available [here](https://github.com/PearCoding/PearRay-Blender).
+There is an open source blender integration addon available [here](https://github.com/PearCoding/PearRay-Blender).
 
 ## Resources
 
@@ -28,45 +28,16 @@ There is an open source (still experimental) blender integration addon available
 * [Trello Board](https://trello.com/b/qKIKNU3K)
 
 ## Installing
-The PearRay build system uses [CMake](https://cmake.org/) and is buildable on
-Windows and Linux systems. MacOS is not tested.
+Please have a look at the README.md.
 
-#### Requirements
-You need at least the following libraries to compile PearRay from source:
-
-- Boost <http://www.boost.org/>
-- Eigen3 <http://eigen.tuxfamily.org>
-- tinyobjloader <https://github.com/syoyo/tinyobjloader> (submodule)
-- simdpp <https://github.com/p12tic/libsimdpp> (submodule)
-- DataLisp <https://github.com/PearCoding/DataLisp> (submodule)
-- OpenImageIO <https://sites.google.com/site/openimageio/home>
-- Intel Threading Building Blocks <https://www.threadingbuildingblocks.org/>
-
-Following libraries are optional:
-
-- OpenSubdiv <https://github.com/PixarAnimationStudios/OpenSubdiv>
-- OSL <https://github.com/imageworks/OpenShadingLanguage>
-- Qt <https://www.qt.io/>
-- pybind11 <https://github.com/pybind/pybind11> (submodule)
-
-#### Compile
-* **Linux**
-
-    Just run `cmake` and `make` to compile the source (on the root directory)
-
-        mkdir ./build
-        cd ./build
-        cmake ../
-        make
-
-* **Windows**
-
-    For Windows builds we recommend using CMake GUI and the VisualStudio option.
-
-#### Run
+## Run
 Just run the CLI version.
 
     pearray
+
+or the viewer
+
+    prviewer
 
 For more information about the both interfaces and their command line arguments see their respective pages:
 * [PearRay CLI](/PearCoding/PearRay/wiki/PearRayCLI)
