@@ -38,16 +38,16 @@ The order of feature releases can change!
     * [**DONE**] Better Attribute System
     * [**DONE**] Profiler
 
-* **Version 0.13 (Current)**
-    * [**DONE**] OpenSubdiv
+* Version 0.13
+    * [**DONE**] OpenSubdiv (replaced by Embree internal for now)
     * [**DONE**] Curves
 
-* **Version 0.14 (Next)**
+* **Version 0.14 (Current)**
     * [**DONE**] Spectral Rendering (Hero)
-    * Output Devices
+    * [**DONE**] Output Devices
     * [**DONE**] New Shading Evaluation System
 
-* Version 0.15
+* **Version 0.15 (Next)**
     * Archives / Lazy Loading
     * Path Guiding
 
@@ -83,4 +83,4 @@ The order of feature releases can change!
 
 * Version 1.2
     * udimm support
-    * pTex support
+    * [**DONE**] pTex support
